@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "商品详情",
+  "usingComponents": {
+    "loading-state": "/components/loading-state/LoadingState",
+    "product-spec": "/components/product-spec/ProductSpec"
+  }
+}

@@ -1,0 +1,97 @@
+
+.container.data-v-6a1cca6c {
+  min-height: 100vh;
+  background-color: #f8f8f8;
+}
+.filter-bar.data-v-6a1cca6c {
+  background-color: #fff;
+  display: flex;
+  border-bottom: 1rpx solid #e5e5e5;
+}
+.filter-item.data-v-6a1cca6c {
+  flex: 1;
+  padding: 30rpx;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10rpx;
+  font-size: 28rpx;
+}
+.arrow.data-v-6a1cca6c {
+  font-size: 20rpx;
+  color: #999;
+}
+.product-list.data-v-6a1cca6c {
+  padding: 20rpx;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20rpx;
+}
+.modal-overlay.data-v-6a1cca6c {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+}
+.sort-modal.data-v-6a1cca6c,
+.filter-modal.data-v-6a1cca6c {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+  background-color: #fff;
+  border-radius: 20rpx;
+  padding: 40rpx;
+  min-width: 500rpx;
+}
+.modal-title.data-v-6a1cca6c {
+  font-size: 32rpx;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 40rpx;
+}
+.sort-option.data-v-6a1cca6c,
+.price-option.data-v-6a1cca6c {
+  padding: 25rpx 0;
+  text-align: center;
+  font-size: 28rpx;
+  border-bottom: 1rpx solid #f5f5f5;
+}
+.sort-option.data-v-6a1cca6c:last-child,
+.price-option.data-v-6a1cca6c:last-child {
+  border-bottom: none;
+}
+.sort-option.active.data-v-6a1cca6c,
+.price-option.active.data-v-6a1cca6c {
+  color: #007aff;
+  font-weight: bold;
+}
+.price-filters.data-v-6a1cca6c {
+  margin-bottom: 40rpx;
+}
+.filter-actions.data-v-6a1cca6c {
+  display: flex;
+  gap: 20rpx;
+}
+.reset-btn.data-v-6a1cca6c,
+.confirm-btn.data-v-6a1cca6c {
+  flex: 1;
+  padding: 20rpx;
+  border-radius: 10rpx;
+  font-size: 28rpx;
+}
+.reset-btn.data-v-6a1cca6c {
+  background-color: #f5f5f5;
+  color: #333;
+}
+.confirm-btn.data-v-6a1cca6c {
+  background-color: #007aff;
+  color: #fff;
+}
+

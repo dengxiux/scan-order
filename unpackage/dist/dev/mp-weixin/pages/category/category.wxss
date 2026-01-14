@@ -1,0 +1,29 @@
+
+.container.data-v-682a9774 {
+  display: flex;
+  height: 100vh;
+}
+.category-list.data-v-682a9774 {
+  width: 200rpx;
+  background-color: #f5f5f5;
+  border-right: 1rpx solid #e5e5e5;
+}
+.category-item.data-v-682a9774 {
+  padding: 30rpx 20rpx;
+  text-align: center;
+  font-size: 28rpx;
+  border-bottom: 1rpx solid #e5e5e5;
+}
+.category-item.active.data-v-682a9774 {
+  background-color: #fff;
+  color: #007aff;
+  font-weight: bold;
+}
+.product-list.data-v-682a9774 {
+  flex: 1;
+  padding: 20rpx;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+

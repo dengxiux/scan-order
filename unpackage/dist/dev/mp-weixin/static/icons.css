@@ -1,0 +1,41 @@
+/* 图标字体样式 - 用于tabBar图标 */
+.icon-home::before {
+  content: "🏠";
+}
+
+.icon-category::before {
+  content: "📋";
+}
+
+.icon-cart::before {
+  content: "🛒";
+}
+
+.icon-profile::before {
+  content: "👤";
+}
+
+/* 空状态图标 */
+.icon-empty-cart::before {
+  content: "🛒";
+  font-size: 100rpx;
+  opacity: 0.3;
+}
+
+.icon-empty-category::before {
+  content: "📋";
+  font-size: 100rpx;
+  opacity: 0.3;
+}
+
+.icon-empty-order::before {
+  content: "📄";
+  font-size: 100rpx;
+  opacity: 0.3;
+}
+
+/* 微信图标 */
+.icon-wechat::before {
+  content: "💬";
+  color: #07c160;
+}

@@ -1,0 +1,91 @@
+
+.container.data-v-54825488 {
+  min-height: 100vh;
+  background-color: #f8f8f8;
+  padding-bottom: 120rpx;
+}
+.address-list.data-v-54825488 {
+  padding: 20rpx;
+}
+.address-item.data-v-54825488 {
+  background-color: #fff;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.address-info.data-v-54825488 {
+  flex: 1;
+  margin-right: 20rpx;
+}
+.address-header.data-v-54825488 {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15rpx;
+}
+.contact-name.data-v-54825488 {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #333;
+  margin-right: 20rpx;
+}
+.contact-phone.data-v-54825488 {
+  font-size: 26rpx;
+  color: #666;
+  margin-right: 20rpx;
+}
+.default-tag.data-v-54825488 {
+  background-color: #ff4757;
+  color: #fff;
+  font-size: 20rpx;
+  padding: 4rpx 12rpx;
+  border-radius: 10rpx;
+}
+.address-detail.data-v-54825488 {
+  font-size: 28rpx;
+  color: #666;
+  line-height: 1.5;
+}
+.address-actions.data-v-54825488 {
+  display: flex;
+  flex-direction: column;
+  gap: 15rpx;
+}
+.action-btn.data-v-54825488 {
+  padding: 12rpx 24rpx;
+  border-radius: 8rpx;
+  font-size: 24rpx;
+  border: 1rpx solid #e5e5e5;
+  min-width: 80rpx;
+}
+.edit-btn.data-v-54825488 {
+  background-color: #007aff;
+  color: #fff;
+  border-color: #007aff;
+}
+.delete-btn.data-v-54825488 {
+  background-color: #fff;
+  color: #ff4757;
+  border-color: #ff4757;
+}
+.add-button.data-v-54825488 {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #fff;
+  padding: 20rpx;
+  border-top: 1rpx solid #e5e5e5;
+}
+.add-address-btn.data-v-54825488 {
+  width: 100%;
+  background-color: #007aff;
+  color: #fff;
+  border-radius: 20rpx;
+  padding: 25rpx;
+  font-size: 30rpx;
+  font-weight: bold;
+}
+

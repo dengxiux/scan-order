@@ -1,0 +1,15 @@
+
+.container.data-v-57280228 {
+  background-color: #f8f8f8;
+  min-height: 100vh;
+}
+.content.data-v-57280228 {
+  padding: 20rpx;
+}
+.title.data-v-57280228 {
+  font-size: 32rpx;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 40rpx;
+}
+

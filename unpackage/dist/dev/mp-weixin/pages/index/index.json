@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "扫码点餐",
+  "usingComponents": {
+    "banner-swiper": "/components/banner-swiper/BannerSwiper",
+    "product-card": "/components/product-card/ProductCard"
+  }
+}

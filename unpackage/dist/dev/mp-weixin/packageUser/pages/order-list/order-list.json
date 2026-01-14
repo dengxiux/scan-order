@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "订单列表",
+  "usingComponents": {
+    "empty-state": "/components/empty-state/EmptyState"
+  }
+}

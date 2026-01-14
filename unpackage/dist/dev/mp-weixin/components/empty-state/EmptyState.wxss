@@ -1,0 +1,36 @@
+
+.empty-state.data-v-5aec6bc6 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100rpx 40rpx;
+  text-align: center;
+}
+.empty-icon.data-v-5aec6bc6 {
+  width: 200rpx;
+  height: 200rpx;
+  margin-bottom: 40rpx;
+  opacity: 0.6;
+}
+.empty-title.data-v-5aec6bc6 {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20rpx;
+}
+.empty-description.data-v-5aec6bc6 {
+  font-size: 28rpx;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 60rpx;
+}
+.empty-action.data-v-5aec6bc6 {
+  background-color: #007aff;
+  color: #fff;
+  border-radius: 10rpx;
+  padding: 20rpx 40rpx;
+  font-size: 28rpx;
+  border: none;
+}
+

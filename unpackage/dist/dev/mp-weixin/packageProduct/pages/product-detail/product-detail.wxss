@@ -1,0 +1,74 @@
+
+.container.data-v-ec04ba68 {
+  min-height: 100vh;
+  background-color: #fff;
+}
+.product-images.data-v-ec04ba68 {
+  height: 600rpx;
+}
+.product-image.data-v-ec04ba68 {
+  width: 100%;
+  height: 100%;
+}
+.product-info.data-v-ec04ba68 {
+  padding: 30rpx;
+}
+.product-header.data-v-ec04ba68 {
+  margin-bottom: 30rpx;
+}
+.product-name.data-v-ec04ba68 {
+  font-size: 36rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+  display: block;
+}
+.product-price.data-v-ec04ba68 {
+  display: flex;
+  align-items: center;
+}
+.current-price.data-v-ec04ba68 {
+  font-size: 32rpx;
+  color: #ff4757;
+  font-weight: bold;
+  margin-right: 20rpx;
+}
+.original-price.data-v-ec04ba68 {
+  font-size: 24rpx;
+  color: #999;
+  text-decoration: line-through;
+}
+.product-description.data-v-ec04ba68 {
+  padding: 30rpx 0;
+  border-top: 1rpx solid #f5f5f5;
+}
+.description-text.data-v-ec04ba68 {
+  font-size: 28rpx;
+  line-height: 1.6;
+  color: #666;
+}
+.action-bar.data-v-ec04ba68 {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #fff;
+  padding: 20rpx;
+  border-top: 1rpx solid #e5e5e5;
+  display: flex;
+  gap: 20rpx;
+}
+.add-cart-btn.data-v-ec04ba68 {
+  flex: 1;
+  background-color: #ffa502;
+  color: #fff;
+  border-radius: 10rpx;
+  font-size: 28rpx;
+}
+.buy-now-btn.data-v-ec04ba68 {
+  flex: 1;
+  background-color: #ff4757;
+  color: #fff;
+  border-radius: 10rpx;
+  font-size: 28rpx;
+}
+

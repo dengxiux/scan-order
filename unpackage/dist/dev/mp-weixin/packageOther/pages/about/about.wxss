@@ -1,0 +1,95 @@
+
+.container.data-v-c18e382e {
+  min-height: 100vh;
+  background-color: #f8f8f8;
+}
+.header.data-v-c18e382e {
+  background-color: #fff;
+  text-align: center;
+  padding: 60rpx 40rpx;
+}
+.logo.data-v-c18e382e {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 20rpx;
+  margin-bottom: 20rpx;
+}
+.app-name.data-v-c18e382e {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+  display: block;
+  margin-bottom: 10rpx;
+}
+.version.data-v-c18e382e {
+  font-size: 24rpx;
+  color: #999;
+}
+.content.data-v-c18e382e {
+  padding: 20rpx;
+}
+.section.data-v-c18e382e {
+  background-color: #fff;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+}
+.section-title.data-v-c18e382e {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20rpx;
+  display: block;
+}
+.section-content.data-v-c18e382e {
+  font-size: 28rpx;
+  color: #666;
+  line-height: 1.6;
+}
+.feature-list.data-v-c18e382e {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+.feature-item.data-v-c18e382e {
+  display: flex;
+  align-items: center;
+}
+.feature-icon.data-v-c18e382e {
+  font-size: 32rpx;
+  margin-right: 20rpx;
+}
+.feature-text.data-v-c18e382e {
+  font-size: 28rpx;
+  color: #666;
+}
+.contact-info.data-v-c18e382e {
+  display: flex;
+  flex-direction: column;
+  gap: 15rpx;
+}
+.contact-item.data-v-c18e382e {
+  display: flex;
+  align-items: center;
+}
+.contact-label.data-v-c18e382e {
+  font-size: 28rpx;
+  color: #666;
+  min-width: 160rpx;
+}
+.contact-value.data-v-c18e382e {
+  font-size: 28rpx;
+  color: #333;
+}
+.contact-value.data-v-c18e382e:first-of-type {
+  color: #007aff;
+}
+.footer.data-v-c18e382e {
+  text-align: center;
+  padding: 40rpx;
+}
+.copyright.data-v-c18e382e {
+  font-size: 24rpx;
+  color: #999;
+}
+

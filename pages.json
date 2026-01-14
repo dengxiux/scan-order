@@ -1,0 +1,166 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "扫码点餐"
+			}
+		},
+		{
+			"path": "pages/category/category",
+			"style": {
+				"navigationBarTitleText": "分类"
+			}
+		},
+		{
+			"path": "pages/cart/cart",
+			"style": {
+				"navigationBarTitleText": "购物车"
+			}
+		},
+		{
+			"path": "pages/profile/profile",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		}
+	],
+	"subPackages": [
+		{
+			"root": "packageProduct",
+			"name": "product",
+			"pages": [
+				{
+					"path": "pages/product-detail/product-detail",
+					"style": {
+						"navigationBarTitleText": "商品详情"
+					}
+				},
+				{
+					"path": "pages/product-search/product-search",
+					"style": {
+						"navigationBarTitleText": "商品搜索"
+					}
+				},
+				{
+					"path": "pages/product-list/product-list",
+					"style": {
+						"navigationBarTitleText": "商品列表"
+					}
+				}
+			]
+		},
+		{
+			"root": "packageUser",
+			"name": "user",
+			"pages": [
+				{
+					"path": "pages/order-list/order-list",
+					"style": {
+						"navigationBarTitleText": "订单列表"
+					}
+				},
+				{
+					"path": "pages/order-detail/order-detail",
+					"style": {
+						"navigationBarTitleText": "订单详情"
+					}
+				},
+				{
+					"path": "pages/user-info/user-info",
+					"style": {
+						"navigationBarTitleText": "个人信息"
+					}
+				},
+				{
+					"path": "pages/address-list/address-list",
+					"style": {
+						"navigationBarTitleText": "收货地址"
+					}
+				},
+				{
+					"path": "pages/address-edit/address-edit",
+					"style": {
+						"navigationBarTitleText": "编辑地址"
+					}
+				}
+			]
+		},
+		{
+			"root": "packageOther",
+			"name": "other",
+			"pages": [
+				{
+					"path": "pages/about/about",
+					"style": {
+						"navigationBarTitleText": "关于我们"
+					}
+				},
+				{
+					"path": "pages/feedback/feedback",
+					"style": {
+						"navigationBarTitleText": "意见反馈"
+					}
+				},
+				{
+					"path": "pages/help/help",
+					"style": {
+						"navigationBarTitleText": "帮助中心"
+					}
+				}
+			]
+		}
+	],
+	"preloadRule": {
+		"pages/index/index": {
+			"network": "all",
+			"packages": ["product"]
+		},
+		"pages/category/category": {
+			"network": "all", 
+			"packages": ["product"]
+		},
+		"pages/profile/profile": {
+			"network": "all",
+			"packages": ["user"]
+		}
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "扫码点餐",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#007AFF",
+		"borderStyle": "black",
+		"backgroundColor": "#F8F8F8",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"iconPath": "static/tabbar/home_default.png",
+				"selectedIconPath": "static/tabbar/home_active.png",
+				"text": "主页"
+			},
+			{
+				"pagePath": "pages/category/category",
+				"iconPath": "static/tabbar/mall_default.png",
+				"selectedIconPath": "static/tabbar/mall_active.png",
+				"text": "分类"
+			},
+			{
+				"pagePath": "pages/cart/cart",
+				"iconPath": "static/tabbar/cart_default.png",
+				"selectedIconPath": "static/tabbar/cart_active.png",
+				"text": "购物车"
+			},
+			{
+				"pagePath": "pages/profile/profile",
+				"iconPath": "static/tabbar/mine_default.png",
+				"selectedIconPath": "static/tabbar/mine_active.png",
+				"text": "我的"
+			}
+		]
+	}
+}

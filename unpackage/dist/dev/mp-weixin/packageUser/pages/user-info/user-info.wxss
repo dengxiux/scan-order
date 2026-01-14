@@ -1,0 +1,100 @@
+
+.container.data-v-22fc566c {
+  min-height: 100vh;
+  background-color: #f8f8f8;
+  padding: 20rpx;
+}
+.user-info-card.data-v-22fc566c {
+  background-color: #fff;
+  border-radius: 20rpx;
+  padding: 40rpx;
+  margin-bottom: 20rpx;
+}
+.avatar-section.data-v-22fc566c {
+  text-align: center;
+  margin-bottom: 40rpx;
+}
+.avatar.data-v-22fc566c {
+  width: 160rpx;
+  height: 160rpx;
+  border-radius: 80rpx;
+  margin-bottom: 20rpx;
+}
+.change-avatar-btn.data-v-22fc566c {
+  background-color: #007aff;
+  color: #fff;
+  border-radius: 30rpx;
+  padding: 15rpx 30rpx;
+  font-size: 26rpx;
+}
+.info-section.data-v-22fc566c {
+  border-top: 1rpx solid #f5f5f5;
+  padding-top: 30rpx;
+}
+.info-item.data-v-22fc566c {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30rpx;
+}
+.info-item.data-v-22fc566c:last-child {
+  margin-bottom: 0;
+}
+.info-label.data-v-22fc566c {
+  font-size: 28rpx;
+  color: #333;
+}
+.info-value-wrapper.data-v-22fc566c {
+  display: flex;
+  align-items: center;
+}
+.info-value.data-v-22fc566c {
+  font-size: 28rpx;
+  color: #666;
+  margin-right: 20rpx;
+}
+.edit-btn.data-v-22fc566c {
+  font-size: 26rpx;
+  color: #007aff;
+}
+.settings-card.data-v-22fc566c {
+  background-color: #fff;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin-bottom: 40rpx;
+}
+.card-title.data-v-22fc566c {
+  font-size: 30rpx;
+  font-weight: bold;
+  margin-bottom: 30rpx;
+  padding-bottom: 20rpx;
+  border-bottom: 1rpx solid #f5f5f5;
+}
+.setting-item.data-v-22fc566c {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25rpx 0;
+  border-bottom: 1rpx solid #f5f5f5;
+}
+.setting-item.data-v-22fc566c:last-child {
+  border-bottom: none;
+}
+.setting-label.data-v-22fc566c {
+  font-size: 28rpx;
+  color: #333;
+}
+.setting-arrow.data-v-22fc566c {
+  font-size: 24rpx;
+  color: #999;
+}
+.logout-btn.data-v-22fc566c {
+  width: 100%;
+  background-color: #ff4757;
+  color: #fff;
+  border-radius: 20rpx;
+  padding: 25rpx;
+  font-size: 30rpx;
+  font-weight: bold;
+}
+

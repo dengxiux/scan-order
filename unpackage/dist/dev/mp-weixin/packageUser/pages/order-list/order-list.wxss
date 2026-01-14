@@ -1,0 +1,140 @@
+
+.container.data-v-80016170 {
+  min-height: 100vh;
+  background-color: #f8f8f8;
+}
+.tab-bar.data-v-80016170 {
+  background-color: #fff;
+  display: flex;
+  border-bottom: 1rpx solid #e5e5e5;
+}
+.tab-item.data-v-80016170 {
+  flex: 1;
+  padding: 30rpx 0;
+  text-align: center;
+  font-size: 28rpx;
+  color: #666;
+}
+.tab-item.active.data-v-80016170 {
+  color: #007aff;
+  font-weight: bold;
+  border-bottom: 4rpx solid #007aff;
+}
+.order-list.data-v-80016170 {
+  padding: 20rpx;
+}
+.order-item.data-v-80016170 {
+  background-color: #fff;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+}
+.order-header.data-v-80016170 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+.order-number.data-v-80016170 {
+  font-size: 26rpx;
+  color: #666;
+}
+.order-status.data-v-80016170 {
+  font-size: 26rpx;
+  font-weight: bold;
+}
+.order-status.pending.data-v-80016170 {
+  color: #ff9500;
+}
+.order-status.paid.data-v-80016170 {
+  color: #007aff;
+}
+.order-status.completed.data-v-80016170 {
+  color: #34c759;
+}
+.order-status.cancelled.data-v-80016170 {
+  color: #999;
+}
+.order-products.data-v-80016170 {
+  margin-bottom: 20rpx;
+}
+.product-item.data-v-80016170 {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15rpx;
+}
+.product-image.data-v-80016170 {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 10rpx;
+  margin-right: 20rpx;
+}
+.product-info.data-v-80016170 {
+  flex: 1;
+}
+.product-name.data-v-80016170 {
+  font-size: 28rpx;
+  font-weight: bold;
+  margin-bottom: 5rpx;
+  display: block;
+}
+.product-spec.data-v-80016170 {
+  font-size: 24rpx;
+  color: #666;
+  margin-bottom: 5rpx;
+  display: block;
+}
+.product-price.data-v-80016170 {
+  font-size: 26rpx;
+  color: #ff4757;
+}
+.more-products.data-v-80016170 {
+  font-size: 24rpx;
+  color: #999;
+  text-align: center;
+  display: block;
+  margin-top: 10rpx;
+}
+.order-footer.data-v-80016170 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+  padding-top: 20rpx;
+  border-top: 1rpx solid #f5f5f5;
+}
+.order-time.data-v-80016170 {
+  font-size: 24rpx;
+  color: #999;
+}
+.order-total.data-v-80016170 {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #ff4757;
+}
+.order-actions.data-v-80016170 {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20rpx;
+}
+.action-btn.data-v-80016170 {
+  padding: 15rpx 30rpx;
+  border-radius: 10rpx;
+  font-size: 26rpx;
+  border: 1rpx solid #e5e5e5;
+}
+.cancel-btn.data-v-80016170 {
+  background-color: #fff;
+  color: #666;
+}
+.pay-btn.data-v-80016170 {
+  background-color: #ff4757;
+  color: #fff;
+  border-color: #ff4757;
+}
+.reorder-btn.data-v-80016170 {
+  background-color: #007aff;
+  color: #fff;
+  border-color: #007aff;
+}
+

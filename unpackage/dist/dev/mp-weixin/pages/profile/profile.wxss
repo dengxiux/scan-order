@@ -1,0 +1,72 @@
+
+.container.data-v-60cb334c {
+  min-height: 100vh;
+  background-color: #f8f8f8;
+}
+.profile-content.data-v-60cb334c {
+  padding: 40rpx 20rpx;
+}
+.user-info.data-v-60cb334c {
+  background-color: #fff;
+  border-radius: 20rpx;
+  padding: 40rpx;
+  text-align: center;
+  margin-bottom: 40rpx;
+}
+.avatar.data-v-60cb334c {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 60rpx;
+  margin-bottom: 20rpx;
+}
+.nickname.data-v-60cb334c {
+  font-size: 32rpx;
+  font-weight: bold;
+}
+.menu-list.data-v-60cb334c {
+  background-color: #fff;
+  border-radius: 20rpx;
+}
+.menu-item.data-v-60cb334c {
+  padding: 30rpx 40rpx;
+  border-bottom: 1rpx solid #f5f5f5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.menu-item.data-v-60cb334c:last-child {
+  border-bottom: none;
+}
+.menu-text.data-v-60cb334c {
+  font-size: 28rpx;
+}
+.menu-arrow.data-v-60cb334c {
+  color: #999;
+  font-size: 24rpx;
+}
+.login-content.data-v-60cb334c {
+  padding: 100rpx 40rpx;
+  text-align: center;
+}
+.login-info.data-v-60cb334c {
+  margin-bottom: 80rpx;
+}
+.login-title.data-v-60cb334c {
+  font-size: 36rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+  display: block;
+}
+.login-desc.data-v-60cb334c {
+  font-size: 28rpx;
+  color: #666;
+  display: block;
+}
+.login-btn.data-v-60cb334c {
+  background-color: #07c160;
+  color: #fff;
+  border-radius: 10rpx;
+  padding: 20rpx 60rpx;
+  font-size: 28rpx;
+}
+

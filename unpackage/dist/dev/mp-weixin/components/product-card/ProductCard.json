@@ -1,0 +1,6 @@
+{
+  "component": true,
+  "usingComponents": {
+    "product-spec": "/components/product-spec/ProductSpec"
+  }
+}
